@@ -2,6 +2,11 @@
 
 Documento las clases de css que me sirvieron para manipular los estilos del header odds mediante shortcode y les puedan ser de utilidad para futuros proyectos las clases tienen una clase custom que le puse "custom_styles" le pueden poner la que ustedes gusten, las clases están mencionadas y pueden ir probando cambios con las propiedades css que ustedes necesiten agregarles.
 
+Ejemplo:
+
+**[sd-widgets widget="headerOdds" sport="Hockey" league="nhl" class="custom_styles"]**
+
+Este es shortcode de headerodds, la variable propiedad class es la que deben cambiar al nombre que gusten para tener una clase personalizada y poder cambiar los estilos del widget.
 
 
 .custom_styles column_attr mfn-inline-editor clearfix p{.....}
