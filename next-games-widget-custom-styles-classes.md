@@ -6,7 +6,7 @@ Ejemplo:
 
 **[sd-widgets widget="nextGames" sport="basketball" league="ncaab" class="custom2_style"]**
 
-Este es shortcode de headerodds, la variable propiedad class es la que deben cambiar al nombre que gusten para tener una clase personalizada y poder cambiar los estilos del widget.
+Este es shortcode de next games widget, la variable propiedad class es la que deben cambiar al nombre que gusten para tener una clase personalizada y poder cambiar los estilos del widget.
 
 .custom2_style .tw-w-\[285px\] {.....}
 
